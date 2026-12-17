@@ -1,64 +1,112 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ishitha&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Developer&descAlignY=62&descAlign=50" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E9B7C8,50:B58A9B,100:563B45&height=220&section=header&text=ISHITHA&fontSize=65&fontColor=FFF8F0&animation=fadeIn&fontAlignY=40" width="100%"/>
 
-### 🚀 Building projects with HTML, CSS, C, Python & DSA
+<h2>🌷 Aspiring Software Developer</h2>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sunnam-ishitha-135295440)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ishitha3)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ishitha.03)
+<p>
+  <i>Dream. Design. Develop. Repeat.</i>
+</p>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=20&duration=3000&pause=1000&color=C58A9E&center=true&vCenter=true&width=500&lines=Hello%2C+World!;Creative+Mind+%7C+Tech+Enthusiast;Building+ideas+with+code!" />
+
+<br/><br/>
+
+<a href="https://github.com/ishitha3">
+  <img src="https://img.shields.io/badge/GitHub-563B45?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/sunnam-ishitha-135295440/">
+  <img src="https://img.shields.io/badge/LinkedIn-BB8297?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-### 👋 About Me
+## 🎀 About Me
 
-- 🔭 **Aspiring Developer**, currently building projects to break into tech
-- 🌱 Focused on **DSA in Python & C, HTML, CSS**
-- 💻 Comfortable across: **HTML, CSS, C, Python, DSA**
-- 📚 Learning in public — every project is documented so my growth is visible
-- 🎯 Goal: Become a strong **Software Developer**
-- ✨ Fun Fact: I love purple aesthetic 💜
-
----
-
-### 🛠️ Technical Skills
-
-- **Languages:** Python, C, HTML, CSS
-- **Concepts:** DSA - Arrays, Strings, Linked List, Stack, Queue, Trees
-- **Tools:** Git, GitHub, VS Code
+- 🎓 B.Tech Student
+- 💻 Aspiring Software Developer
+- 🐍 Learning Python & DSA
+- 🎨 Interested in UI/UX and creative development
+- 🌱 Exploring new technologies
+- ✨ Turning ideas into projects
 
 ---
 
-### 🚀 My Projects
+## 💻 Tech Stack
 
-#### 📚 DSA Practice - Python
-- **Made with:** Python, DSA
-- **What I did:** Arrays, Strings, Linked List, Stack, Queue practice problems
-- **Link:** [View Repository](https://github.com/ishitha3/python-dsa)
+<div align="center">
 
-> More projects coming soon... 💜
+<img src="https://skillicons.dev/icons?i=python,c,html,css,js,git,github,vscode" />
 
----
-
-### 🎯 My Goals
-
-- [ ] Complete DSA in Python & C
-- [ ] Build 5+ projects in HTML, CSS & Python
-- [ ] Improve problem-solving skills
-- [ ] Become a skilled software developer
+</div>
 
 ---
 
-### 📫 Connect With Me
+## 🌱 Currently Learning
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sunnam-ishitha-135295440)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ishitha3)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ishitha.03)
+<div align="center">
+
+| Topic | Focus |
+|---|---|
+| 🐍 Python | Programming |
+| 🧩 DSA | Problem Solving |
+| 🌐 Web Development | HTML, CSS, JavaScript |
+| 💡 Software Development | Building projects |
+
+</div>
+
+---
+
+## 🚀 My Projects
+
+<div align="center">
+
+<a href="https://github.com/ishitha3">
+<img src="https://img.shields.io/badge/LifeOS-Personal_Dashboard-E8B8C8?style=for-the-badge"/>
+</a>
+
+<a href="https://github.com/ishitha3">
+<img src="https://img.shields.io/badge/Portfolio-Developer_Website-BB91B1?style=for-the-badge"/>
+</a>
+
+<a href="https://github.com/ishitha3">
+<img src="https://img.shields.io/badge/Event_Buddy-Event_Management-C58A9E?style=for-the-badge"/>
+</a>
+
+<a href="https://github.com/ishitha3">
+<img src="https://img.shields.io/badge/Calculator-Web_Project-806477?style=for-the-badge"/>
+</a>
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ishitha3&show_icons=true&theme=rose_pine&hide_border=true"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishitha3&layout=compact&theme=rose_pine&hide_border=true"/>
+
+</div>
 
 ---
 
 <div align="center">
-💜 Thanks for visiting my profile!
+
+### 💌 Let's Connect
+
+<a href="https://github.com/ishitha3">GitHub</a> •
+<a href="https://www.linkedin.com/in/sunnam-ishitha-135295440/">LinkedIn</a>
+
+<br/><br/>
+
+<i>"A little creativity, a little curiosity, and a lot of code." ✨</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:563B45,50:B58A9B,100:E9B7C8&height=120&section=footer" width="100%"/>
+
 </div>
